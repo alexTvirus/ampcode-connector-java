@@ -1,0 +1,14 @@
+C:\Users\Hello\Downloads\ampcode-connector-main\ampcode-connector-java\src\main\java\com\ampcode\connector\controllers\ProxyController.java
+C:\Users\Hello\Downloads\ampcode-connector-main\ampcode-connector-java\src\main\java\com\ampcode\connector\services\ProxyService.java
+C:\Users\Hello\Downloads\ampcode-connector-main\ampcode-connector-java\src\main\java\com\ampcode\connector\providers\impl\AntigravityProvider.java
+C:\Users\Hello\Downloads\ampcode-connector-main\ampcode-connector-java\src\main\java\com\ampcode\connector\providers\impl\CodexProvider.java
+C:\Users\Hello\Downloads\ampcode-connector-main\ampcode-connector-java\src\main\java\com\ampcode\connector\auth\OAuthConfig.java
+C:\Users\Hello\Downloads\ampcode-connector-main\ampcode-connector-java\src\main\java\com\ampcode\connector\auth\AuthController.java
+C:\Users\Hello\Downloads\ampcode-connector-main\ampcode-connector-java\src\main\java\com\ampcode\connector\providers\impl\GeminiProvider.java
+C:\Users\Hello\Downloads\ampcode-connector-main\ampcode-connector-java\src\main\java\com\ampcode\connector\auth\TokenStore.java
+C:\Users\Hello\Downloads\ampcode-connector-main\ampcode-connector-java\src\main\java\com\ampcode\connector\Application.java
+C:\Users\Hello\Downloads\ampcode-connector-main\ampcode-connector-java\src\main\java\com\ampcode\connector\auth\AuthService.java
+C:\Users\Hello\Downloads\ampcode-connector-main\ampcode-connector-java\src\main\java\com\ampcode\connector\providers\impl\AnthropicProvider.java
+C:\Users\Hello\Downloads\ampcode-connector-main\ampcode-connector-java\src\main\java\com\ampcode\connector\providers\ProviderRegistry.java
+C:\Users\Hello\Downloads\ampcode-connector-main\ampcode-connector-java\src\main\java\com\ampcode\connector\auth\PkceUtil.java
+C:\Users\Hello\Downloads\ampcode-connector-main\ampcode-connector-java\src\main\java\com\ampcode\connector\providers\Provider.java

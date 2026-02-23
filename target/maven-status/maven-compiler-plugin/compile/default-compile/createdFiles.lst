@@ -1,0 +1,16 @@
+com\ampcode\connector\providers\impl\AntigravityProvider.class
+com\ampcode\connector\controllers\ProxyController.class
+com\ampcode\connector\providers\Provider.class
+com\ampcode\connector\auth\AuthController.class
+com\ampcode\connector\auth\OAuthConfig.class
+com\ampcode\connector\providers\impl\AnthropicProvider.class
+com\ampcode\connector\Application.class
+com\ampcode\connector\providers\impl\CodexProvider.class
+com\ampcode\connector\auth\TokenStore$Token.class
+com\ampcode\connector\auth\PkceUtil.class
+com\ampcode\connector\auth\OAuthConfig$ProviderConfig.class
+com\ampcode\connector\providers\ProviderRegistry.class
+com\ampcode\connector\providers\impl\GeminiProvider.class
+com\ampcode\connector\auth\AuthService.class
+com\ampcode\connector\services\ProxyService.class
+com\ampcode\connector\auth\TokenStore.class

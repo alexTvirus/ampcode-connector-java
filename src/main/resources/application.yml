@@ -1,0 +1,6 @@
+server:
+  port: 8080
+
+amp:
+  upstream:
+    base-url: "https://api.ampcode.com"
